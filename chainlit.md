@@ -1,14 +1,19 @@
-# Welcome to Chainlit! 🚀🤖
+# Amplenote Chat
 
-Hi there, Developer! 👋 We're excited to have you on board. Chainlit is a powerful tool designed to help you prototype, debug and share applications built on top of LLMs.
+Your AI-powered assistant for exploring and querying your Amplenote notes.
 
-## Useful Links 🔗
+## What I can do
 
-- **Documentation:** Get started with our comprehensive [Chainlit Documentation](https://docs.chainlit.io) 📚
-- **Discord Community:** Join our friendly [Chainlit Discord](https://discord.gg/k73SQ3FyUh) to ask questions, share your projects, and connect with other developers! 💬
+- **Answer questions about your notes** -- ask about topics, projects, or themes from your recent notes
+- **Summarize your notes** -- get a quick overview of what you've been writing about
+- **General knowledge** -- ask me anything, even if it's not related to your notes
 
-We can't wait to see what you create with Chainlit! Happy coding! 💻😊
+## Tips
 
-## Welcome screen
+- Mention "my notes" or "amplenote" to search your notes for context
+- Specify a time range like "last 7 days" to narrow results
+- If authentication is needed, you'll be guided through the process
 
-To modify the welcome screen, edit the `chainlit.md` file at the root of your project. If you do not want a welcome screen, just leave this file empty.
+## Getting Started
+
+Just type a message below to get started!
